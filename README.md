@@ -127,6 +127,12 @@ tv brief
 
 ---
 
+## Use It From Your Phone
+
+Run `claude remote-control` on your computer and use the Claude app's Code tab, or run `npm run mobile` and add it as a connector for normal Claude chats. See [MOBILE_SETUP.md](MOBILE_SETUP.md).
+
+---
+
 ## Morning Brief Workflow
 
 This is the feature that turns this from a toolkit into a daily habit.
@@ -308,9 +314,9 @@ Claude Code  ←→  MCP Server (stdio)  ←→  CDP (port 9222)  ←→  Tradin
 ```
 
 - **78 original tools** + **3 morning brief tools** = 81 MCP tools total
-- **Transport**: MCP over stdio + CLI (`tv` command)
+- **Transport**: MCP over stdio + CLI (`tv` command), plus optional token-protected HTTP (`npm run mobile`)
 - **Connection**: Chrome DevTools Protocol on localhost:9222
-- **No external network calls** — everything runs locally
+- **No external network calls** — everything runs locally, unless you set up phone access
 - **Zero extra dependencies** beyond the original
 
 ---

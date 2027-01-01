@@ -148,4 +148,6 @@ These tools can return large payloads. Follow these rules to avoid context bloat
 Claude Code ←→ MCP Server (stdio) ←→ CDP (localhost:9222) ←→ TradingView Desktop (Electron)
 ```
 
+Phone access (`npm run mobile`, see `MOBILE_SETUP.md`): `src/http.js` serves the same tools over token-protected HTTP. Tools are registered in `src/create-server.js`; the remote tool policy (blocked tools, paper-only trading, inline screenshots) is in `src/remote-tools.js`.
+
 Pine graphics path: `study._graphics._primitivesCollection.dwglines.get('lines').get(false)._primitivesDataById`
